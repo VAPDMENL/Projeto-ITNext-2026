@@ -64,12 +64,10 @@ A validação do protótipo será realizada com o cliente ITNext. Os seguintes a
 
 ### Registro do feedback
 
-> Esta seção deve ser preenchida após a validação com o cliente.
-
-- **Pontos positivos:** A definir.
-- **Problemas ou dificuldades observados:** A definir.
-- **Sugestões de melhorias:** A definir.
-- **Alterações solicitadas:** A definir.
+- **Pontos positivos:** Sistema de insights.
+- **Problemas ou dificuldades observados:** .
+- **Sugestões de melhorias:** Tornar o design mais limpo.
+- **Alterações solicitadas:** Exibir conteúdo dos arquivos e interromper upload após se identificar alguma incompatibilidade.
 
 ## Próximos passos
 
